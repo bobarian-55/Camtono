@@ -1,6 +1,16 @@
 {
   "description": "Watch state for Marvel Star Wars (1977 series) issues #2 and #6, CGC 9.8 only.",
-  "last_checked": "2026-10-28",
+  "last_checked": "2026-11-30",
+  "pending_leads": [
+    {
+      "note": "WebSearch-only method (direct ha.com fetch returns 403) surfaced possible Heritage lots via issue index pages, but could not retrieve a direct /itm/ URL or confirm sold-vs-active status. Needs manual verification before counting as a confirmed find.",
+      "leads": [
+        {"source": "Heritage Auctions", "issue": "#2", "grade": "CGC 9.8", "auction": "122602", "lot": "13633", "date": "2026-01-13", "price_shown": "$1,556 (Make Offer to Owner, unconfirmed sold status)"},
+        {"source": "Heritage Auctions", "issue": "#2", "grade": "CGC 9.8", "auction": "122621", "lot": "17943", "date": "2026-05-26", "price_shown": "$2,013+ (Make Offer to Owner, unconfirmed sold status)"},
+        {"source": "Heritage Auctions", "issue": "#6", "grade": "CGC 9.8", "variant": "Signature Series - Roy Thomas", "auction": "122620", "lot": "15990", "date": "2026-05-19", "price_shown": "not shown (sign-in required / Make Offer)"}
+      ]
+    }
+  ],
   "items": [
     {
       "key": "ha.com|https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/121441-12409.s",
