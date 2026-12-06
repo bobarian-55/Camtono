@@ -1,6 +1,6 @@
 {
   "description": "Watch state for Marvel Star Wars (1977 series) issues #2 and #6, CGC 9.8 only.",
-  "last_checked": "2026-10-28",
+  "last_checked": "2026-12-06",
   "items": [
     {
       "key": "ha.com|https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/121441-12409.s",
@@ -37,6 +37,42 @@
       "sale_date": "2013-11-17",
       "description": "Marvel Star Wars #6 (1977) CGC 9.8 White Pages. Historical Heritage lot #13353. Possibly covered by a Bleeding Cool article noting an in-progress bid of $210 before close.",
       "date_first_seen": "2026-10-28"
+    },
+    {
+      "key": "ha.com|auction122602-lot13633",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/122602-13633.s",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "~$1,556 (unconfirmed — shown as a 'Make Offer to Owner' figure; final sold price hidden behind HA sign-in)",
+      "status": "listed/offer (Heritage archive, unconfirmed as sold)",
+      "sale_date": "2026-01-13",
+      "description": "Marvel Star Wars #2 (1977) CGC NM/MT 9.8 White Pages, Heritage Auction 122602, Lot 13633. URL constructed from Heritage's standard lot-page slug pattern (confirmed via two prior entries using the identical slug) combined with the auction/lot numbers found via web search; not independently fetch-verified since direct ha.com page fetches are blocked in this environment.",
+      "date_first_seen": "2026-12-06"
+    },
+    {
+      "key": "ha.com|auction122450-lot14180",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/122450-14180.s",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "~$1,710 (unconfirmed — final sold price hidden behind HA sign-in)",
+      "status": "listed/offer (Heritage archive, unconfirmed as sold)",
+      "sale_date": "2024-12-10",
+      "description": "Marvel Star Wars #2 (1977) CGC NM/MT 9.8 White Pages, Heritage Auction 122450, Lot 14180. URL constructed from Heritage's standard lot-page slug pattern; not independently fetch-verified (see note on lot 13633 above).",
+      "date_first_seen": "2026-12-06"
+    },
+    {
+      "key": "ha.com|auction122211-lot13750",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-6-marvel-1977-cgc-nm-mt-98-white-pages/a/122211-13750.s",
+      "issue": "#6",
+      "grade": "CGC 9.8",
+      "price": "~$810 (unconfirmed — final sold price hidden behind HA sign-in)",
+      "status": "listed/offer (Heritage archive, unconfirmed as sold)",
+      "sale_date": "2022-03-14",
+      "description": "Marvel Star Wars #6 (1977) CGC NM/MT 9.8 White Pages, Heritage Auction 122211, Lot 13750. URL constructed from Heritage's standard lot-page slug pattern; not independently fetch-verified (see note on lot 13633 above).",
+      "date_first_seen": "2026-12-06"
     }
   ]
 }
