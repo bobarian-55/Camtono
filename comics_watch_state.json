@@ -1,6 +1,6 @@
 {
   "description": "Watch state for Marvel Star Wars (1977 series) issues #2 and #6, CGC 9.8 only.",
-  "last_checked": "2026-10-28",
+  "last_checked": "2026-12-08",
   "items": [
     {
       "key": "ha.com|https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/121441-12409.s",
@@ -37,6 +37,18 @@
       "sale_date": "2013-11-17",
       "description": "Marvel Star Wars #6 (1977) CGC 9.8 White Pages. Historical Heritage lot #13353. Possibly covered by a Bleeding Cool article noting an in-progress bid of $210 before close.",
       "date_first_seen": "2026-10-28"
+    },
+    {
+      "key": "ebay.com|https://www.ebay.com/itm/165106199272",
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/165106199272",
+      "issue": "#6",
+      "grade": "CGC 9.8",
+      "price": "not confirmed (price not visible in search result; listing may since have ended)",
+      "status": "listing (unconfirmed active/sold)",
+      "sale_date": null,
+      "description": "Marvel Star Wars #6 (1977) CGC 9.8 White Pages — surfaced via eBay search with matching title and grade, but a follow-up search could not re-confirm the listing or its price. Recommend manual check.",
+      "date_first_seen": "2026-12-08"
     }
   ]
 }
