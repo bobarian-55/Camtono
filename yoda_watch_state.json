@@ -1,5 +1,11 @@
 {
   "description": "Watch state for Lawrence Noble 1990 Killian Industries bronze Yoda statue (limited edition of 50, ~8-11in, made for Empire Strikes Back 10th anniversary). Excludes the unrelated 31-inch life-size Yoda statue.",
-  "last_checked": "2026-10-17 (re-checked, web-search-only method)",
-  "items": []
+  "last_checked": "2026-12-14 (web-search-only method; checked eBay active+sold, Heritage Auctions ha.com, Propstore propstoreauction.com)",
+  "items": [],
+  "notes": [
+    "2026-12-14: No current/active eBay listings found for the 1990 Killian Industries edition-of-50 bronze Yoda (~8-11in). No Heritage Auctions lots found for this specific edition (Heritage's only Noble Yoda bronze on record is the excluded 31in/34in life-size piece, ha.com lot sold $22,500 May 2025).",
+    "2026-12-14: Propstore Lot #450 (William Plumb Collection, Artist Proof #3 of 6) is the life-size statue at 24x24x34in -- EXCLUDED per watch criteria, sold Aug 2023.",
+    "2026-12-14: Propstore Lot #411 (William Plumb Collection, 'Lawrence Noble Original Small-Scale Bronze Yoda Statue', marked 'YODA #1') is Noble's unique original sculpt/prototype, not a numbered Killian Industries edition-of-50 piece -- EXCLUDED as not matching edition criteria. Sold for $10,080 (9 bids, est. $5,000-10,000); exact sale date/year not confirmed by search snippets.",
+    "2026-12-14: An Etsy listing (not a tracked source per watch scope: eBay/Heritage/Propstore only) was seen offering a piece numbered 15/50, matching the target item's description closely, for reference/context only -- not added to tracked items since Etsy is out of scope."
+  ]
 }
