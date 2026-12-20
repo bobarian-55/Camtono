@@ -1,6 +1,6 @@
 {
   "description": "Watch state for Marvel Star Wars (1977 series) issues #2 and #6, CGC 9.8 only.",
-  "last_checked": "2026-10-28",
+  "last_checked": "2026-12-20",
   "items": [
     {
       "key": "ha.com|https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/121441-12409.s",
@@ -37,6 +37,146 @@
       "sale_date": "2013-11-17",
       "description": "Marvel Star Wars #6 (1977) CGC 9.8 White Pages. Historical Heritage lot #13353. Possibly covered by a Bleeding Cool article noting an in-progress bid of $210 before close.",
       "date_first_seen": "2026-10-28"
+    },
+    {
+      "key": "ebay.com|https://www.ebay.com/itm/165106199272",
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/165106199272",
+      "issue": "#6",
+      "grade": "CGC 9.8",
+      "price": "$449.00",
+      "status": "listed (Buy It Now, active)",
+      "description": "Star Wars #6 (Marvel, 1977) CGC 9.8 White Pages, seller carlucci2 (774 feedback, 100% positive), described by seller as \"Highest Graded!\"",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ebay.com|absolutecomicsandstatues|sw2-cgc98-hansolo-1599.99",
+      "source": "eBay",
+      "url": "UNRESOLVED - search eBay for \"Star Wars #2 1977 Marvel Comics CGC 9.8 1st app Han Solo White Pages\", seller absolutecomicsandstatues",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$1,599.99",
+      "status": "listed (Buy It Now, active)",
+      "description": "Star Wars #2 (1977) CGC 9.8 White Pages, seller absolutecomicsandstatues (100% feedback), Brand New, seller claims 1st app Han Solo. Direct item link could not be resolved via web search this run.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ebay.com|unknown-seller|sw2-cgc98-obiwan-3899.95",
+      "source": "eBay",
+      "url": "UNRESOLVED - search eBay for Star Wars #2 CGC 9.8 White Pages, Buy It Now $3,899.95, seller markets as 1st appearance of Obi-Wan Kenobi",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$3,899.95",
+      "status": "listed (Buy It Now, active)",
+      "description": "Star Wars #2 (1977) CGC 9.8 White Pages, 10 watchers at time of search. Direct item link could not be resolved via web search this run.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ebay.com|unknown-seller|sw2-cgc98-jabba-auction-683",
+      "source": "eBay",
+      "url": "UNRESOLVED - search eBay for \"Star Wars 2 Marvel 1977 CGC 9.8 white pgs 1st appearance KEY Jabba the Hut\" auction format",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$683.00 (current bid, 90 bids, at search-snapshot time; auction likely since ended)",
+      "status": "auction (snapshot, likely ended by now)",
+      "description": "Star Wars #2 (1977) CGC 9.8 White Pages, live-auction format with 90 bids when seen; ~1 day 22 hrs remaining at snapshot time. Direct item link could not be resolved via web search this run.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122621|lot-17943",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31348 (index page; direct lot permalink not resolved via search this run - look up Auction 122621, Lot 17943)",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$2,013 (shown as current \"Make Offer to Owner\" price; realized/original sale price hidden behind sign-in)",
+      "status": "available via Heritage Make-an-Offer resale",
+      "sale_date": "2026-05-26",
+      "description": "Star Wars #2 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122621, Lot 17943.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122602|lot-13633",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31348 (index page; direct lot permalink not resolved via search this run - look up Auction 122602, Lot 13633)",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$1,556 (Make Offer to Owner price; realized price hidden behind sign-in)",
+      "status": "available via Heritage Make-an-Offer resale",
+      "sale_date": "2026-01-13",
+      "description": "Star Wars #2 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122602, Lot 13633.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122450|lot-14180",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31348 (index page; direct lot permalink not resolved via search this run - look up Auction 122450, Lot 14180)",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$1,710 (Make Offer to Owner price; realized price hidden behind sign-in)",
+      "status": "available via Heritage Make-an-Offer resale",
+      "sale_date": "2024-12-10",
+      "description": "Star Wars #2 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122450, Lot 14180.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122447|lot-16190",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31348 (index page; direct lot permalink not resolved via search this run - look up Auction 122447, Lot 16190)",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$1,980 (Make Offer to Owner price; realized price hidden behind sign-in)",
+      "status": "available via Heritage Make-an-Offer resale",
+      "sale_date": "2024-11-19",
+      "description": "Star Wars #2 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122447, Lot 16190.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122403|lot-16197",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31348 (index page; direct lot permalink not resolved via search this run - look up Auction 122403, Lot 16197)",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$3,780 (Make Offer to Owner price; realized price hidden behind sign-in)",
+      "status": "available via Heritage Make-an-Offer resale",
+      "sale_date": "2024-01-16",
+      "description": "Star Wars #2 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122403, Lot 16197.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-7340|lot-94305",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31348 (index page; direct lot permalink not resolved via search this run - look up Auction 7340, Lot 94305)",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "not visible in search results",
+      "status": "sold (Signature Series)",
+      "sale_date": "2023-06-25",
+      "description": "Star Wars #2 Signature Series: Roy Thomas (Marvel, 1977) CGC NM/MT 9.8 White Pages - signed copy, distinct from the standard (unsigned) 9.8 label.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122211|lot-13750",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31750 (index page; direct lot permalink not resolved via search this run - look up Auction 122211, Lot 13750)",
+      "issue": "#6",
+      "grade": "CGC 9.8",
+      "price": "$810.00",
+      "status": "sold",
+      "sale_date": "2022-03-14",
+      "description": "Star Wars #6 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122211, Lot 13750.",
+      "date_first_seen": "2026-12-20"
+    },
+    {
+      "key": "ha.com|auction-122337|lot-14245",
+      "source": "Heritage Auctions",
+      "url": "https://comics.ha.com/comic-issue-index/star-wars.s?id=31750 (index page; direct lot permalink not resolved via search this run - look up Auction 122337, Lot 14245)",
+      "issue": "#6",
+      "grade": "CGC 9.8",
+      "price": "$1,170 or more (Make Offer to Owner price; realized price hidden behind sign-in)",
+      "status": "available via Heritage Make-an-Offer resale",
+      "sale_date": "2023-09-12",
+      "description": "Star Wars #6 (Marvel, 1977) CGC NM/MT 9.8 White Pages. Heritage comic index entry, Auction 122337, Lot 14245.",
+      "date_first_seen": "2026-12-20"
     }
   ]
 }
