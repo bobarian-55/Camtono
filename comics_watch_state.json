@@ -1,7 +1,18 @@
 {
   "description": "Watch state for Marvel Star Wars (1977 series) issues #2 and #6, CGC 9.8 only.",
-  "last_checked": "2026-10-28",
+  "last_checked": "2027-01-01",
   "items": [
+    {
+      "key": "ebay.com|https://www.ebay.com/itm/375205021630",
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/375205021630",
+      "issue": "#2",
+      "grade": "CGC 9.8",
+      "price": "$3,899.95",
+      "status": "active (Buy It Now)",
+      "description": "Star Wars #2, Marvel Comics 1977, CGC 9.8 NM/MT, white pages; 1st appearance of Han Solo, Chewbacca, and Jabba the Hutt's original design. 10 watchers.",
+      "date_first_seen": "2027-01-01"
+    },
     {
       "key": "ha.com|https://comics.ha.com/itm/bronze-age-1970-1979-/science-fiction/star-wars-2-marvel-1977-cgc-nm-mt-98-white-pages/a/121441-12409.s",
       "source": "Heritage Auctions",
